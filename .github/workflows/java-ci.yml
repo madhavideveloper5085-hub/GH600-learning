@@ -20,7 +20,8 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         
-      - name: Verify workflow
+      - name: Verify workflow execution
         run: |
+           echo "GitHub Actions workflow started"
            java -version
            echo "Workflow executed successfully"
