@@ -22,11 +22,11 @@ jobs:
        run: echo "Validation Successful"
 
   deploy:
-   - needs: build
-     runs-on: ubuntu-latest
-     environment: production
+    needs: build
+    runs-on: ubuntu-latest
+    environment: production
 
-     steps:
+    steps:
        - name : Deploy
          run : echo "Deployment Started"
        
