@@ -24,3 +24,10 @@ jobs:
 
       - name: Validate
         run: echo "Validation successful"
+  verify:
+    needs: build
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Verify build result
+        run: echo "Build completed. Verification started."
